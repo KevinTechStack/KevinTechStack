@@ -1,6 +1,6 @@
 ## Hey there 👋
 
-I'm Kevin, **an analytics professional with a strong interest in data analytics, technology, and AI**. I enjoy building projects that start as ideas, turn into experiments, and (hopefully) end as useful insights or solutions.
+I'm Kevin, **a strategy & analytics professional with a strong interest in data analytics, technology, and AI**. I enjoy building projects that start as ideas, turn into experiments, and (hopefully) end as useful insights or solutions.
 
 **This space is where I:**
 
