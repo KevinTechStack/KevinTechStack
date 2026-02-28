@@ -14,7 +14,7 @@ Some projects are polished, some are exploratory — all of them are part of the
 **🛠️What you’ll find here**
 
   * Data analysis & visualization projects
-  * SQL, Python, and BI-focused work
+  * Advanced Excel, SQL, Python, and BI-focused work
   * Exploratory ideas around analytics and AI
   * Real-world problem-solving through data
 
